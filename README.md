@@ -1,0 +1,2 @@
+# DSA-SERIES-IN-C
+Started to learn DSA (9-12-2026) and thought of pushing every code i learn into github tracking my progress
