@@ -13,6 +13,6 @@ int main()
   sum=sum+i;
   i=i+1;
 }
-printf("The sum from %d to %d is: %d",&m,&n,&sum);
+printf("The sum from %d to %d is: %d",m,n,sum);
 return 0;
 }
