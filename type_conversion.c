@@ -6,6 +6,6 @@ int main()
   printf("Enter any integer number:");
   scanf("%d",&a);
   b=(float)a;
-  printf("The floating point of %d is %f",&a,&b);
+  printf("The floating point of %d is %f",a,b);
   return 0;
 }
