@@ -1,2 +1,4 @@
 # DSA-SERIES-IN-C
-Started to learn DSA (9-12-2026) and thought of pushing every code i learn into github tracking my progress
+Started to learn DSA (9-12-2026) and thought of pushing every code i learn into github tracking my progress, to get into google
+DAY 1/500:
+Learnt basics of C, printing statements, scanning inputs, and type conversions and two programs;
