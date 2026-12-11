@@ -7,3 +7,9 @@ and a total commit of 4 Programs on day 1;
  Day 2/500:
  Learnt the looping statements and wrote one program that calculates average of n numbers;
  busy today therefore could not solve more than one;
+
+Day 3/500:
+Learnt break,continue statements function calling, and it's types
+had a really bad headache so couldn't focus much today
+the hype is up, Target is locked, Google 
+I am coming !!!
