@@ -13,3 +13,8 @@ Learnt break,continue statements function calling, and it's types
 had a really bad headache so couldn't focus much today
 the hype is up, Target is locked, Google 
 I am coming !!!
+
+Day 4/500:
+Learnt Call by value, Call by reference did three programs, it was crazy
+now i am going to the event "Gemini for Bharat" 
+seeyaa !!
